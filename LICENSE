@@ -1,0 +1,43 @@
+Copyright (c) 2026 鹰眼打印 (HawkEye Print)
+All Rights Reserved.
+
+================================================================================
+PROPRIETARY SOFTWARE & OFFICIAL DISTRIBUTION NOTICE (非开源闭源软件声明)
+================================================================================
+
+1. Not Open Source (非开源声明)
+   HawkEye Print (鹰眼打印) and all associated applications, desktop binaries,
+   mobile installers, router plugins, NAS/PC gateway packages, documentation,
+   and promotional graphics in this repository are PROPRIETARY SOFTWARE.
+   This repository is published solely for official product introduction,
+   user documentation, and direct distribution of official companion packages.
+
+2. Permitted Personal & End-User Use (允许的最终用户使用)
+   End users may download, install, and run the official unmodified binaries,
+   plugins, and gateway packages provided in this repository and its GitHub
+   Releases for personal, household, educational, or office printing purposes,
+   subject to the applicable product terms published on https://yingyandayin.com
+   and https://hawkeyecopy.com.
+
+3. Restrictions (禁止事项)
+   Without explicit prior written permission from the copyright holder, you
+   may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to derive source code
+     from any distributed executable, installer, or application package;
+   - Modify, repackage, rebrand, sell, rent, or commercially redistribute any
+     binaries, plugins, or promotional assets from this repository;
+   - Remove or alter any copyright, trademark, or proprietary notices.
+
+4. Third-Party Open-Source Components (第三方开源组件声明)
+   Where official packages incorporate open-source fonts or libraries, those
+   components remain subject to their respective open-source licenses.
+
+5. Disclaimer of Warranty (免责声明)
+   THE SOFTWARE AND COMPANION PACKAGES ARE PROVIDED "AS IS", WITHOUT WARRANTY
+   OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+Official Websites:
+- https://yingyandayin.com
+- https://hawkeyecopy.com
+Contact: support@hawkeyecopy.com
