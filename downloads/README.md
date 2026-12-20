@@ -13,7 +13,7 @@
 | 子目录 | 文件名 | 版本 | 大小 | 用途说明 |
 | :--- | :--- | :---: | :---: | :--- |
 | [`android/`](android/) | `hawkeye-print-cn-v1.13.9.apk` | `v1.13.9` | 11.56 MB | **Android 手机端 · 中国官网版 APK**（支持 Android 7.0 ~ Android 16，新增离线 AI 试卷扫描仪；海外用户请前往 [Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) 安装 21 国语言版） |
-| [`windows/`](windows/) | `hawkeye-print-pc-setup-v2.0.9.exe` | `v2.0.9` | 25.81 MB | **纯 Rust Windows 电脑客户端 · 官方安装版**（启动仅 ~63MB、托盘网关仅 ~5MB、3.4× 极速 AI 优化 + 10 国语言，含安装向导、开机自启与标准卸载） |
+| [`windows/`](windows/) | `hawkeye-print-pc-setup-v2.0.9.exe` | `v2.0.9` | 25.81 MB | **纯 Rust Windows 电脑客户端 · 官方安装版**（启动仅 ≈63MB、托盘网关仅 ≈5MB、3.4× 极速 AI 优化 + 10 国语言，含安装向导、开机自启与标准卸载） |
 | [`windows/`](windows/) | `hawkeye-print-pc-v2.0.9.exe` | `v2.0.9` | 19.59 MB | **纯 Rust Windows 电脑客户端 · 免安装绿色版**（独立单文件双击即用，不写注册表，适合办公电脑/U盘随身携带） |
 | [`openwrt/`](openwrt/) | `luci-app-hawkeye-gateway_1.4.0-1_all.ipk` | `v1.4.0-1` | 57 KB | **OpenWrt / iStoreOS 软路由远程打印网关插件**（永久免费 · 全架构通用 `all.ipk`，自带 LuCI 可视化页与一键在线升级） |
 | [`nas-docker/`](nas-docker/) | `hawkeye-gateway-nas.zip` | `v1.4.0` | 57 KB | **群晖 Synology / 飞牛 fnOS / 威联通 / 绿联 / Docker NAS 网关包**（永久免费 · 支持免 Docker 任务计划、Docker Compose 与 `:19180` 一键升级） |
@@ -30,7 +30,7 @@
 | Folder | Filename | Version | Size | Description |
 | :--- | :--- | :---: | :---: | :--- |
 | [`android/`](android/) | `hawkeye-print-cn-v1.13.9.apk` | `v1.13.9` | 11.56 MB | **Android Official Standalone APK (CN Edition)** — Android 7–16 with Offline AI Document Scanner. Global users: install the 21-language edition on [Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print). |
-| [`windows/`](windows/) | `hawkeye-print-pc-setup-v2.0.9.exe` | `v2.0.9` | 25.81 MB | **Pure-Rust Windows PC Client (Installer)** — ~63 MB idle / ~5 MB tray gateway RAM, 3.4x faster AI Optimize, 10 languages, auto-start gateway & standard uninstaller. |
+| [`windows/`](windows/) | `hawkeye-print-pc-setup-v2.0.9.exe` | `v2.0.9` | 25.81 MB | **Pure-Rust Windows PC Client (Installer)** — ≈63 MB idle / ≈5 MB tray gateway RAM, 3.4x faster AI Optimize, 10 languages, auto-start gateway & standard uninstaller. |
 | [`windows/`](windows/) | `hawkeye-print-pc-v2.0.9.exe` | `v2.0.9` | 19.59 MB | **Pure-Rust Windows PC Client (Portable Single-File)** — Zero installation, zero registry footprint, ideal for office PCs & USB drives. |
 | [`openwrt/`](openwrt/) | `luci-app-hawkeye-gateway_1.4.0-1_all.ipk` | `v1.4.0-1` | 57 KB | **OpenWrt / iStoreOS / GL.iNet Router LuCI Plugin** — 100% Freeware, universal `all.ipk` with web UI & 1-click online auto-update. |
 | [`nas-docker/`](nas-docker/) | `hawkeye-gateway-nas.zip` | `v1.4.0` | 57 KB | **Synology / FnOS / QNAP / Docker NAS Gateway** — 100% Freeware, supports 10-sec no-Docker Synology setup, Docker Compose & `:19180` web auto-update. |

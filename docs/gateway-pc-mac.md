@@ -8,7 +8,7 @@
 ## 🇨🇳 简体中文
 
 > **100% 永久免费 · 仅 56 KB · 支持 macOS / Windows / Linux · 内置 `http://127.0.0.1:19180` 网页控制台与一键在线升级**  
-> **提示**：Windows 用户更推荐使用纯 Rust 图形化全功能 [**Windows 电脑客户端 (`v2.0.9 .exe`)**](windows-client.md)（免 Python、托盘仅 ~5 MB 内存、支持共享纯 USB 打印机）；本脚本包面向 **macOS**、**Linux/树莓派** 及偏好轻量脚本的 Windows 用户。
+> **提示**：Windows 用户更推荐使用纯 Rust 图形化全功能 [**Windows 电脑客户端 (`v2.0.9 .exe`)**](windows-client.md)（免 Python、托盘仅 ≈5 MB 内存、支持共享纯 USB 打印机）；本脚本包面向 **macOS**、**Linux/树莓派** 及偏好轻量脚本的 Windows 用户。
 
 ### 1. 下载与前置环境
 - **下载文件**：[`hawkeye-gateway-pc.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip)（[仓库内文件](../downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) · `56 KB` · `v1.4.0`）
@@ -29,7 +29,7 @@
 ## 🌍 English
 
 > **100% Freeware · 56 KB · macOS / Windows / Linux · Built-in `http://127.0.0.1:19180` Web Console & 1-Click Auto-Update**  
-> **Tip**: For Windows, we recommend our full GUI Pure-Rust [**Windows PC Client (`v2.0.9 .exe`)**](windows-client.md#english) (no Python needed, ~5 MB tray RAM, also shares local USB-only printers). This lightweight package is ideal for **macOS**, **Linux / Raspberry Pi**, and headless Windows users.
+> **Tip**: For Windows, we recommend our full GUI Pure-Rust [**Windows PC Client (`v2.0.9 .exe`)**](windows-client.md#english) (no Python needed, ≈5 MB tray RAM, also shares local USB-only printers). This lightweight package is ideal for **macOS**, **Linux / Raspberry Pi**, and headless Windows users.
 
 ### 1. Download & Requirements
 - **Package**: [`hawkeye-gateway-pc.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip) ([In-Repo Copy](../downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) · `56 KB` · `v1.4.0`)
