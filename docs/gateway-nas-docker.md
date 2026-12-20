@@ -1,13 +1,13 @@
 # 🗄️ 群晖 Synology / 飞牛 fnOS / Docker NAS 远程打印网关部署指南
 
-> **内存占用 < 10~30 MB · 100% 永久免费 · 365 天 × 24 小时无人值守 · 自带 `:19180` 可视化网页控制台**  
+> **内存占用 < 10~30 MB · 100% 永久免费 · 支持 `:19180` 网页一键在线升级 · 365 天 × 24 小时无人值守**  
 > 适用系统：**群晖 Synology DSM**、**飞牛私有云 fnOS**、**威联通 QNAP**、**绿联 UGOS**、**极空间**、**TrueNAS**、**Unraid**、**CasaOS** 及任意 Linux 主机。
 
 ---
 
 ## 1. 下载官方 NAS 网关包
 
-- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `30 KB`）
+- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `57 KB` · `v1.4.0`）
 - **压缩包内容**：
   - `lasersharp_gateway.py`（跨平台零外部依赖远程网关核心）
   - `docker-compose.yml` & `Dockerfile`（Docker Compose 一键部署配置）

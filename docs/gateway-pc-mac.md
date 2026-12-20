@@ -1,13 +1,13 @@
 # 💻 Mac / Windows / Linux 轻量远程打印网关脚本包使用指南
 
-> **100% 永久免费 · 仅 30 KB · 支持 macOS / Windows / Linux · 内置 `http://127.0.0.1:19180` 网页控制台**  
-> **提示**：如果您使用的是 **Windows 电脑**，更推荐直接使用图形化全功能 [**Windows 电脑客户端 (`v1.6.8 .exe`)**](windows-client.md)（免安装 Python，且额外支持共享本机 USB 打印机与直接拖拽打印）。本轻量脚本包主要面向 **macOS 苹果电脑**、**Linux 桌面/树莓派** 以及偏好超轻后台脚本的 Windows 极客用户。
+> **100% 永久免费 · 仅 56 KB · 支持 macOS / Windows / Linux · 内置 `http://127.0.0.1:19180` 网页控制台与一键在线升级**  
+> **提示**：如果您使用的是 **Windows 电脑**，更推荐直接使用纯 Rust 图形化全功能 [**Windows 电脑客户端 (`v2.0.9 .exe`)**](windows-client.md)（免安装 Python、托盘常驻仅 ~5 MB 内存，且额外支持共享本机 USB 打印机与直接拖拽打印）。本轻量脚本包主要面向 **macOS 苹果电脑**、**Linux 桌面/树莓派** 以及偏好超轻后台脚本的 Windows 极客用户。
 
 ---
 
 ## 1. 下载轻量网关包
 
-- **下载文件**：[`hawkeye-gateway-pc.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-gateway-pc.zip)（[仓库内文件](../downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) · `30 KB`）
+- **下载文件**：[`hawkeye-gateway-pc.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip)（[仓库内文件](../downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) · `56 KB` · `v1.4.0`）
 - **前置环境**：需安装 Python 3（macOS / Linux 通常已自带；Windows 用户可从 [python.org](https://www.python.org/downloads/) 安装，安装首页务必勾选 **`Add Python to PATH`**）。
 
 ---

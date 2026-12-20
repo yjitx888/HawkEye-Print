@@ -21,7 +21,7 @@
 - **Fuji Xerox 富士施乐 / Kyocera 京瓷 / Ricoh 理光 / Xiaomi 小米 / Huawei 华为** 等所有支持标准局域网 IPP (631) 或 RAW JetDirect (9100) 的打印机
 
 > **纯 USB 老式打印机怎么用？**  
-> 只要将 USB 打印机插在家里的 Windows 电脑上并安装好官方基础驱动，运行永久免费的 [**鹰眼打印 Windows 客户端 (v1.6.8)**](windows-client.md) 并开启「本机作为家中网关」，即可让手机在局域网或 4G/5G 外网远程高清打印到这台纯 USB 打印机！
+> 只要将 USB 打印机插在家里的 Windows 电脑上并安装好官方基础驱动，运行纯 Rust [**鹰眼打印 Windows 客户端 (v2.0.9)**](windows-client.md) 并开启永久免费的「本机作为家中网关」，即可让手机在局域网或 4G/5G 外网远程高清打印到这台纯 USB 打印机！
 
 ---
 

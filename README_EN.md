@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/app-icon.png" alt="HawkEye Print" width="110" />
   <h1>🦅 HawkEye Print (鹰眼打印)</h1>
-  <p><strong>True PC-Grade 600 / 1200 DPI 1-Bit Direct Printing, On-Device Offline Vulkan Scan Cleanup &amp; Zero-Port-Forwarding Remote Print Gateways</strong></p>
+  <p><strong>True PC-Grade 600 / 1200 DPI 1-Bit Direct Printing, Offline AI Document &amp; Exam Scanner, Pure-Rust Windows Client &amp; Free Remote Print Gateways</strong></p>
 
   <p>
     <a href="https://hawkeyecopy.com"><img src="https://img.shields.io/badge/Official_Site-hawkeyecopy.com-2563EB?style=for-the-badge" alt="Official Site" /></a>
     <a href="https://play.google.com/store/apps/details?id=com.hawkeye.print"><img src="https://img.shields.io/badge/Google_Play-com.hawkeye.print-10B981?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
     <a href="https://yingyandayin.com"><img src="https://img.shields.io/badge/中文官网-yingyandayin.com-0EA5E9?style=for-the-badge" alt="Chinese Site" /></a>
-    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/Downloads-Releases-F59E0B?style=for-the-badge" alt="Releases" /></a>
+    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/Downloads-v1.13.9_Releases-F59E0B?style=for-the-badge" alt="Releases" /></a>
   </p>
 
   <p>
@@ -23,34 +23,36 @@
   <img src="assets/en/01-hero-macro-comparison.png" alt="150 DPI Halftone vs Direct 1-Bit 600/1200 DPI" width="100%" />
 </div>
 
-## 🌟 Why HawkEye Print?
+## 🌟 Why HawkEye Print? (Android v1.13.9 · Pure-Rust Windows PC v2.0.9 · Gateways v1.4.0)
 
-Standard mobile print spoolers and cloud print apps frequently downsample documents into 150–300 DPI 8-bit grayscale bitmaps, triggering messy halftone dithering on monochrome laser drums, breaking `.docx` layouts, and locking basic tools behind weekly subscriptions. **HawkEye Print** solves these issues with a local-first native printing engine:
+Standard mobile print spoolers and cloud print apps frequently downsample documents into 150–300 DPI 8-bit grayscale bitmaps, triggering messy halftone dithering on monochrome laser drums, breaking `.docx` layouts, and locking basic tools behind weekly subscriptions. **HawkEye Print** solves these issues with a 100% local-first native engine:
 
+- **📷 New Offline AI Document & Exam Scanner (Android v1.13.9)**: 100% on-device with zero cloud upload — live auto-edge tracking & auto-capture, **2D Coons-Patch curved page flattening**, **mixed-lighting day/night shadow removal** (spotless pure-white `#FFFFFF` paper while preserving vivid illustrations, colored borders & pastel callout boxes with zero seams), 6 dedicated scan modes, 8-handle 3x-loupe crop/rotate, **~2–3s fast capture-to-result**, direct 600 DPI printing & Pro HD Image / Long-Image / Multi-Page PDF export.
 - **🖨️ Native 600 / 1200 DPI 1-Bit Direct Transmission**: Bypasses blurry OS print spoolers and streams compressed 1-bit raster jobs straight to **TCP Port 9100 (RAW/PJL)** or **Port 631 (IPP)**. Delivers PC-identical crispness across Brother, HP, Canon, Epson, Xerox, Kyocera, Ricoh, Pantum, and generic network printers—while cutting toner waste by ~35%.
-- **✨ 100% On-Device Offline Vulkan "AI Optimize"**: Neural 2x super-resolution and shadow/watermark cleanup runs locally on your GPU (works even in Airplane Mode on local Wi-Fi, with zero cloud uploads). Supports per-page scope selection (`All`, `Page 1`, `Current`, or custom ranges like `1, 3-5`) with a persistent 3-tier cache.
-- **📐 A3 / 11×17" Tabloid Split to Full-Size A4 / Letter + Manual Duplex Wizard**: Automatically splits wide 2-column spreads into 2 full-scale sheets with **Saddle-Stitch booklet reordering (`[4|1], [2|3]` → `1, 2, 3, 4`)**, interactive 2/3-box drag cropping, batch ±90°/180° page rotation, and a foolproof Odd/Reverse-Even manual duplex wizard for single-sided printers.
-- **📝 Local 1:1 Office (`.docx`) Vector Layout**: Metric-compatible open-source font engine (plus local `.ttf/.otf` font import) keeps desktop tables, pagination, and STEM formulas intact locally.
-- **☁️ 4 Free Zero-Port-Forwarding Remote Gateways (Works Behind CGNAT)**: Revive legacy LAN or 15-year-old USB-only printers (e.g., HP LaserJet 1020, Brother HL-2240D, Canon LBP2900) for remote 600/1200 DPI printing via a collision-checked 6-character pairing code—**no static IP, no router port forwarding, no heavy CUPS setup**.
-- **🚫 Zero Accounts · Zero Ads · Zero Weekly Subscriptions**: Free daily 600/1200 DPI LAN quota on Android + 100% freeware Windows PC client & gateways + optional one-time lifetime mobile unlock via Google Play Billing.
+- **✨ On-Device "AI Optimize" & Physical De-Watermark V4 Engine**: 1:1 parity across Android (Vulkan) and Pure-Rust Windows PC (AVX2+FMA+Winograd **3.4x faster**, ~3.5s per full page). Eliminates dim-photo tiled watermarks & glare smudges while preserving red stamps and color annotations.
+- **📐 A3 / 11×17" Split, 1/2/4-Up N-Up Layout, 9 Paper Sizes & Tray/Bin Selection**: 4-layer anti-clipping A3→2×A4 split with **Saddle-Stitch reordering**, interactive 2/3-box cropping, 1-page erase outside, paper-saving 1/2/4-up layout, all 9 standard paper sizes (`A4, Letter, Legal, Executive, A5, JIS B5, A6, 16K, A3`), Input Trays, Output Bins & Manual Duplex Wizard.
+- **📧 Direct Email & Web Invoice Print + Universal Formats**: Print `.eml`, Microsoft Outlook `.msg`, `.mhtml`, `.html` (preserving inline QR/barcodes & merging attachments), multi-page CCITT G4 Fax `.tiff`, vector `.svg/.svgz`, transparent `WebP/PNG` & local 1:1 `.docx` vector layout.
+- **⚡ Pure-Rust Native Windows PC Client v2.0.9**: Ultra-lean architecture (**~63 MB idle RAM**, **~5 MB tray gateway standby**), silky 60+ FPS UI, 10 auto-detected languages & 1-click in-app self-updater.
+- **☁️ 4 Free Zero-Port-Forwarding Remote Gateways (Remote Print v2 · 8–20x Faster)**: Revive legacy LAN or USB-only printers via a 6-digit pairing code with cross-node resume and 1-click gateway auto-update (`v1.4.0`) — **no static IP, no router port forwarding, no heavy CUPS setup**.
+- **🚫 Zero Accounts · Zero Ads · Zero Weekly Subscriptions**: 100% localized in **21 languages** on Google Play with free daily printing, forever-free Home Gateways, and an optional one-time lifetime Pro unlock via Google Play Billing.
 
 ---
 
 ## 📦 Official Companion Downloads
 
-All companion desktop binaries and remote print gateways are **100% Freeware** (no account required, unlimited pages). Download directly from **[GitHub Releases (v1.10.3)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** or browse [`downloads/`](downloads/):
+All Home Relay Gateways are **100% Freeware forever** (unlimited pages, no account). Download directly from **[GitHub Releases (v1.13.9)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** or browse [`downloads/`](downloads/):
 
 | Platform / Package | Version | Filename | Size | License | Direct Download |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **🖥️ Windows PC Client (Installer)** | `v1.6.8` | `hawkeye-print-pc-setup-v1.6.8.exe` | 15.42 MB | **100% Freeware** | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-print-pc-setup-v1.6.8.exe) |
-| **💼 Windows PC Client (Portable Single-File)** | `v1.6.8` | `hawkeye-print-pc-v1.6.8.exe` | 15.05 MB | **100% Freeware** | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-print-pc-v1.6.8.exe) |
-| **📱 Android App (Google Play Global)** | `v1.10.3` | `com.hawkeye.print` | Play Store | Free Tier + One-Time Unlock | [Get on Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) |
-| **📱 Android App (CN Official APK)** | `v1.10.3` | `hawkeye-print-cn-v1.10.3.apk` | 10.35 MB | Free Tier + Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-print-cn-v1.10.3.apk) |
-| **🛜 OpenWrt / GL.iNet / iStoreOS LuCI Plugin** | `v1.2.7` | `luci-app-hawkeye-gateway_1.2.7-1_all.ipk` | 27 KB | **100% Freeware** | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/luci-app-hawkeye-gateway_1.2.7-1_all.ipk) |
-| **🗄️ Synology / FnOS / Docker NAS Gateway** | `v1.2.7` | `hawkeye-gateway-nas.zip` | 30 KB | **100% Freeware** | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-gateway-nas.zip) |
-| **💻 macOS / Windows / Linux Script Gateway** | `v1.2.7` | `hawkeye-gateway-pc.zip` | 30 KB | **100% Freeware** | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.10.3/hawkeye-gateway-pc.zip) |
+| **📱 Android App (Google Play Global)** | `v1.13.9` | `com.hawkeye.print` | Play Store | 21 Languages · Free Tier + One-Time Unlock | [Get on Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) |
+| **📱 Android App (CN Official APK)** | `v1.13.9` | `hawkeye-print-cn-v1.13.9.apk` | 11.56 MB | Free Gateway & Daily Quota + Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-cn-v1.13.9.apk) |
+| **🖥️ Windows PC Client (Installer · Pure Rust)** | `v2.0.9` | `hawkeye-print-pc-setup-v2.0.9.exe` | 25.81 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-setup-v2.0.9.exe) |
+| **💼 Windows PC Client (Portable · Pure Rust)** | `v2.0.9` | `hawkeye-print-pc-v2.0.9.exe` | 19.59 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-v2.0.9.exe) |
+| **🛜 OpenWrt / GL.iNet / iStoreOS LuCI Plugin** | `v1.4.0-1` | `luci-app-hawkeye-gateway_1.4.0-1_all.ipk` | 57 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/luci-app-hawkeye-gateway_1.4.0-1_all.ipk) |
+| **🗄️ Synology / FnOS / Docker NAS Gateway** | `v1.4.0` | `hawkeye-gateway-nas.zip` | 57 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip) |
+| **💻 macOS / Windows / Linux Script Gateway** | `v1.4.0` | `hawkeye-gateway-pc.zip` | 56 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip) |
 
-Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt).
+Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt). Full release history: [hawkeyecopy.com/changelog.html](https://hawkeyecopy.com/changelog.html).
 
 ---
 
@@ -62,8 +64,8 @@ Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt).
 ### 8x Loupe Inspection: 8pt Serifs, Calculus Formulas & Barcodes
 <img src="assets/en/03-macro-sheet-detail.png" alt="8x Loupe Inspection" width="100%" />
 
-### 100% On-Device Vulkan AI Cleanup & Local DOCX Layout
-<img src="assets/en/04-offline-vulkan-ai-docx.png" alt="On-Device Vulkan AI Cleanup & Local DOCX" width="100%" />
+### 100% On-Device AI Cleanup, Physical De-Watermark V4 & Local DOCX Layout
+<img src="assets/en/04-offline-vulkan-ai-docx.png" alt="On-Device AI Cleanup & Local DOCX" width="100%" />
 
 ### 11×17" Tabloid / A3 Spread Split & Manual Duplex Wizard
 <img src="assets/en/05-tabloid-split-duplex.png" alt="Tabloid & A3 Split + Manual Duplex" width="100%" />
@@ -75,10 +77,10 @@ Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ## 🌐 Official Links & Support
 
-- **Global Website**: [https://hawkeyecopy.com](https://hawkeyecopy.com)
+- **Global Website**: [https://hawkeyecopy.com](https://hawkeyecopy.com) ([Changelog](https://hawkeyecopy.com/changelog.html))
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.hawkeye.print](https://play.google.com/store/apps/details?id=com.hawkeye.print)
-- **Privacy Policy**: [https://hawkeyecopy.com/privacy-policy.html](https://hawkeyecopy.com/privacy-policy.html)
-- **Chinese Official Website**: [https://yingyandayin.com](https://yingyandayin.com)
+- **Privacy Policy (20 Languages)**: [https://hawkeyecopy.com/privacy-policy.html](https://hawkeyecopy.com/privacy-policy.html)
+- **Chinese Official Website**: [https://yingyandayin.com](https://yingyandayin.com) ([更新日志](https://yingyandayin.com/changelog.html))
 - **Support Email**: `support@hawkeyecopy.com`
 - **Issue Tracker / Printer Compatibility Reports**: [GitHub Issues](https://github.com/yjitx888/HawkEye-Print/issues)
 
