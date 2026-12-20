@@ -75,6 +75,19 @@ Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt). Full release 
 
 ---
 
+## 📚 Companion Documentation (Bilingual CN / EN)
+
+- 🖥️ [**Pure-Rust Windows PC Client Guide (v2.0.9 Installer / Portable / USB Printer Sharing)**](docs/windows-client.md#english)
+- 🛜 [**OpenWrt / iStoreOS Router LuCI Plugin Installation Guide (v1.4.0-1)**](docs/gateway-openwrt.md#english)
+- 🗄️ [**Synology / FnOS / QNAP / Docker NAS Gateway Deployment Guide (v1.4.0)**](docs/gateway-nas-docker.md#english)
+- 💻 [**macOS / Windows / Linux Lightweight Gateway Script Guide (v1.4.0)**](docs/gateway-pc-mac.md#english)
+- 🖨️ [**Supported Printer Brands & LAN 9100 / 631 Troubleshooting**](docs/supported-printers.md#english)
+- ❓ [**Frequently Asked Questions & Technical Wiki (FAQ)**](docs/faq.md#english)
+- 🔒 [**Security, Privacy & SHA-256 Verification Guide**](SECURITY_AND_PRIVACY.md#english)
+- 📦 [**Downloads Index & Checksums**](downloads/README.md#english)
+
+---
+
 ## 🌐 Official Links & Support
 
 - **Global Website**: [https://hawkeyecopy.com](https://hawkeyecopy.com) ([Changelog](https://hawkeyecopy.com/changelog.html))
