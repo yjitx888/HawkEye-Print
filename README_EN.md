@@ -8,6 +8,7 @@
     <a href="https://play.google.com/store/apps/details?id=com.hawkeye.print"><img src="https://img.shields.io/badge/Google_Play-com.hawkeye.print-10B981?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
     <a href="https://yingyandayin.com"><img src="https://img.shields.io/badge/中文官网-yingyandayin.com-0EA5E9?style=for-the-badge" alt="Chinese Site" /></a>
     <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/Downloads-v1.15.4_Releases-F59E0B?style=for-the-badge" alt="Releases" /></a>
+    <a href="https://t.me/+XzgeGtfvDbZlNGE1"><img src="https://img.shields.io/badge/Telegram-Community_Group-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Community Group" /></a>
   </p>
 
   <p>
@@ -95,6 +96,7 @@ Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt). Full release 
 - **Google Play Store**: [https://play.google.com/store/apps/details?id=com.hawkeye.print](https://play.google.com/store/apps/details?id=com.hawkeye.print)
 - **Privacy Policy (20 Languages)**: [https://hawkeyecopy.com/privacy-policy.html](https://hawkeyecopy.com/privacy-policy.html)
 - **Chinese Official Website**: [https://yingyandayin.com](https://yingyandayin.com) ([更新日志](https://yingyandayin.com/changelog.html))
+- **Telegram Community & Support Group**: [https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1)
 - **Support Email**: `support@hawkeyecopy.com`
 - **Issue Tracker / Printer Compatibility Reports**: [GitHub Issues](https://github.com/yjitx888/HawkEye-Print/issues)
 

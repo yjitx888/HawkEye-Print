@@ -8,6 +8,7 @@
     <a href="https://hawkeyecopy.com"><img src="https://img.shields.io/badge/Global_Site-hawkeyecopy.com-0EA5E9?style=for-the-badge" alt="Global Site" /></a>
     <a href="https://play.google.com/store/apps/details?id=com.hawkeye.print"><img src="https://img.shields.io/badge/Google_Play-com.hawkeye.print-10B981?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
     <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/最新下载-v1.15.4_Releases-F59E0B?style=for-the-badge" alt="GitHub Releases" /></a>
+    <a href="https://t.me/+XzgeGtfvDbZlNGE1"><img src="https://img.shields.io/badge/Telegram_群-加入交流-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 交流群" /></a>
   </p>
 
   <p>
@@ -106,6 +107,7 @@
 - **🇨🇳 中文官方网站**：[https://yingyandayin.com](https://yingyandayin.com)（[更新日志](https://yingyandayin.com/changelog.html)）
 - **🌍 国际官方网站**：[https://hawkeyecopy.com](https://hawkeyecopy.com)（[Privacy Policy](https://hawkeyecopy.com/privacy-policy.html) · [Changelog](https://hawkeyecopy.com/changelog.html)）
 - **📲 Google Play 商店**：[https://play.google.com/store/apps/details?id=com.hawkeye.print](https://play.google.com/store/apps/details?id=com.hawkeye.print)
+- **✈️ 官方 Telegram 交流群**：[https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1)
 - **🐧 官方技术支持与交流 QQ 群**：`740202108`（鹰眼打印交流群）
 - **📧 官方支持邮箱**：`support@hawkeyecopy.com`
 - **🐞 问题反馈与打印机型号适配建议**：欢迎在本仓库 [Issues](https://github.com/yjitx888/HawkEye-Print/issues) 提交您的打印机型号、固件信息与使用建议！
