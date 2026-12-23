@@ -7,7 +7,7 @@
     <a href="https://hawkeyecopy.com"><img src="https://img.shields.io/badge/Official_Site-hawkeyecopy.com-2563EB?style=for-the-badge" alt="Official Site" /></a>
     <a href="https://play.google.com/store/apps/details?id=com.hawkeye.print"><img src="https://img.shields.io/badge/Google_Play-com.hawkeye.print-10B981?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
     <a href="https://yingyandayin.com"><img src="https://img.shields.io/badge/中文官网-yingyandayin.com-0EA5E9?style=for-the-badge" alt="Chinese Site" /></a>
-    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/Downloads-v1.13.9_Releases-F59E0B?style=for-the-badge" alt="Releases" /></a>
+    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/Downloads-v1.15.4_Releases-F59E0B?style=for-the-badge" alt="Releases" /></a>
   </p>
 
   <p>
@@ -23,34 +23,35 @@
   <img src="assets/en/01-hero-macro-comparison.png" alt="150 DPI Halftone vs Direct 1-Bit 600/1200 DPI" width="100%" />
 </div>
 
-## 🌟 Why HawkEye Print? (Android v1.13.9 · Pure-Rust Windows PC v2.0.9 · Gateways v1.4.0)
+## 🌟 Why HawkEye Print? (Android v1.15.4 · Pure-Rust Windows PC v2.1.8 · Gateways v1.4.8)
 
-Standard mobile print spoolers and cloud print apps frequently downsample documents into 150–300 DPI 8-bit grayscale bitmaps, triggering messy halftone dithering on monochrome laser drums, breaking `.docx` layouts, and locking basic tools behind weekly subscriptions. **HawkEye Print** solves these issues with a 100% local-first native engine:
+Standard mobile print spoolers and cloud print apps frequently downsample documents into 150–300 DPI 8-bit grayscale bitmaps, triggering messy halftone dithering on monochrome laser drums, capping multi-page inkjet PDFs at blurry 300 DPI, breaking `.docx` layouts, and locking basic tools behind weekly subscriptions. **HawkEye Print** solves these issues with a 100% local-first native engine:
 
-- **📷 New Offline AI Document & Exam Scanner (Android v1.13.9)**: 100% on-device with zero cloud upload — live auto-edge tracking & auto-capture, **2D Coons-Patch curved page flattening**, **mixed-lighting day/night shadow removal** (spotless pure-white `#FFFFFF` paper while preserving vivid illustrations, colored borders & pastel callout boxes with zero seams), 6 dedicated scan modes, 8-handle 3x-loupe crop/rotate, **≈2–3s fast capture-to-result**, direct 600 DPI printing & Pro HD Image / Long-Image / Multi-Page PDF export.
-- **🖨️ Native 600 / 1200 DPI 1-Bit Direct Transmission**: Bypasses blurry OS print spoolers and streams compressed 1-bit raster jobs straight to **TCP Port 9100 (RAW/PJL)** or **Port 631 (IPP)**. Delivers PC-identical crispness across Brother, HP, Canon, Epson, Xerox, Kyocera, Ricoh, Pantum, and generic network printers—while cutting toner waste by ≈35%.
+- **🎨 Full 600 DPI High-Quality Color Multi-Page PDFs on Wireless Inkjets + Auto-Duplex Orientation Fix (v1.15.4 / PC v2.1.8 / Gateways v1.4.8)**: Unlocks full 600 DPI sheet-by-sheet color output across multi-page PDFs when High-Quality mode is enabled on wireless inkjets (`Brother DCP-T436W / T420W / T720DW`, Epson `WF-7845 / EcoTank`, Canon & HP), paired with Brother inkjet sleep-wake protection and exact PWG/URF long-edge vs. short-edge auto-duplex back-side transforms.
+- **🖨️ Native 600 / 1200 DPI 1-Bit Direct Transmission + 0.25pt Hairline Guard & Legacy IPP 1.1 Fix**: Bypasses blurry OS print spoolers and streams compressed 1-bit raster or vector jobs straight to **TCP Port 9100** or **Port 631 (IPP)** across Brother, HP, Canon, Epson, Fuji Xerox (`DocuPrint P355 d`), Kyocera, Ricoh, and Pantum printers—with `0.25pt` dark & pale-color hairline anti-dropout reinforcement.
+- **📷 14 Paper & Photo Sizes (Full-Bleed 4R/5R/L + 1:1 mm ID Photos) & Offline AI Document Scanner**: Supports all 14 office, exam & photo sizes (`4×6" 4R`, `5×7" 5R`, `3.5×5" L`, `Hagaki`, `A4`, `Letter`, `Legal`, `Executive`, `A5`, `JIS B5`, `A6`, `16K`, `A3`) with 1:1 physical millimeter ID/Passport photo layout, plus a 100% offline AI Scanner (**2D curved page flattening** & **mixed-lighting shadow removal** in ≈2–3s).
 - **✨ On-Device "AI Optimize" & Physical De-Watermark V4 Engine**: 1:1 parity across Android (Vulkan) and Pure-Rust Windows PC (AVX2+FMA+Winograd **3.4x faster**, ≈3.5s per full page). Eliminates dim-photo tiled watermarks & glare smudges while preserving red stamps and color annotations.
-- **📐 A3 / 11×17" Split, 1/2/4-Up N-Up Layout, 9 Paper Sizes & Tray/Bin Selection**: 4-layer anti-clipping A3→2×A4 split with **Saddle-Stitch reordering**, interactive 2/3-box cropping, 1-page erase outside, paper-saving 1/2/4-up layout, all 9 standard paper sizes (`A4, Letter, Legal, Executive, A5, JIS B5, A6, 16K, A3`), Input Trays, Output Bins & Manual Duplex Wizard.
+- **📐 A3 / 11×17" Split, 1/2/4-Up N-Up Layout & Tray/Bin Selection**: 4-layer anti-clipping A3→2×A4 split with **Saddle-Stitch reordering**, interactive 2/3-box cropping, 1-page erase outside, paper-saving 1/2/4-up layout, Input Trays, Output Bins & Manual Duplex Wizard.
 - **📧 Direct Email & Web Invoice Print + Universal Formats**: Print `.eml`, Microsoft Outlook `.msg`, `.mhtml`, `.html` (preserving inline QR/barcodes & merging attachments), multi-page CCITT G4 Fax `.tiff`, vector `.svg/.svgz`, transparent `WebP/PNG` & local 1:1 `.docx` vector layout.
-- **⚡ Pure-Rust Native Windows PC Client v2.0.9**: Ultra-lean architecture (**≈63 MB idle RAM**, **≈5 MB tray gateway standby**), silky 60+ FPS UI, 10 auto-detected languages & 1-click in-app self-updater.
-- **☁️ 4 Free Zero-Port-Forwarding Remote Gateways (Remote Print v2 · 8–20x Faster)**: Revive legacy LAN or USB-only printers via a 6-digit pairing code with cross-node resume and 1-click gateway auto-update (`v1.4.0`) — **no static IP, no router port forwarding, no heavy CUPS setup**.
+- **⚡ Pure-Rust Native Windows PC Client v2.1.8**: Ultra-lean architecture (**≈63 MB idle RAM**, **≈5 MB tray gateway standby**), silky 60+ FPS UI, 10 auto-detected languages & SHA-256 verified 1-click in-app self-updater.
+- **☁️ 4 Free Zero-Port-Forwarding E2EE v3 Remote Gateways (`v1.4.8`)**: Revive legacy LAN or USB-only printers via a 6-digit pairing code with end-to-end encryption (zero cloud document storage) and 1-click gateway auto-update — **no static IP, no router port forwarding, no heavy CUPS setup**.
 - **🚫 Zero Accounts · Zero Ads · Zero Weekly Subscriptions**: 100% localized in **21 languages** on Google Play with free daily printing, forever-free Home Gateways, and an optional one-time lifetime Pro unlock via Google Play Billing.
 
 ---
 
 ## 📦 Official Companion Downloads
 
-All Home Relay Gateways are **100% Freeware forever** (unlimited pages, no account). Download directly from **[GitHub Releases (v1.13.9)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** or browse [`downloads/`](downloads/):
+All Home Relay Gateways are **100% Freeware forever** (unlimited pages, no account). Download directly from **[GitHub Releases (v1.15.4)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** or browse [`downloads/`](downloads/):
 
 | Platform / Package | Version | Filename | Size | License | Direct Download |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **📱 Android App (Google Play Global)** | `v1.13.9` | `com.hawkeye.print` | Play Store | 21 Languages · Free Tier + One-Time Unlock | [Get on Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) |
-| **📱 Android App (CN Official APK)** | `v1.13.9` | `hawkeye-print-cn-v1.13.9.apk` | 11.56 MB | Free Gateway & Daily Quota + Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-cn-v1.13.9.apk) |
-| **🖥️ Windows PC Client (Installer · Pure Rust)** | `v2.0.9` | `hawkeye-print-pc-setup-v2.0.9.exe` | 25.81 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-setup-v2.0.9.exe) |
-| **💼 Windows PC Client (Portable · Pure Rust)** | `v2.0.9` | `hawkeye-print-pc-v2.0.9.exe` | 19.59 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-v2.0.9.exe) |
-| **🛜 OpenWrt / GL.iNet / iStoreOS LuCI Plugin** | `v1.4.0-1` | `luci-app-hawkeye-gateway_1.4.0-1_all.ipk` | 57 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/luci-app-hawkeye-gateway_1.4.0-1_all.ipk) |
-| **🗄️ Synology / FnOS / Docker NAS Gateway** | `v1.4.0` | `hawkeye-gateway-nas.zip` | 57 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip) |
-| **💻 macOS / Windows / Linux Script Gateway** | `v1.4.0` | `hawkeye-gateway-pc.zip` | 56 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip) |
+| **📱 Android App (Google Play Global)** | `v1.15.4` | `com.hawkeye.print` | Play Store | 21 Languages · Free Tier + One-Time Unlock | [Get on Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) |
+| **📱 Android App (CN Official APK)** | `v1.15.4` | `hawkeye-print-cn-v1.15.4.apk` | 11.34 MB | Free Gateway & Daily Quota + Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-cn-v1.15.4.apk) |
+| **🖥️ Windows PC Client (Installer · Pure Rust)** | `v2.1.8` | `hawkeye-print-pc-setup-v2.1.8.exe` | 26.32 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-setup-v2.1.8.exe) |
+| **💼 Windows PC Client (Portable · Pure Rust)** | `v2.1.8` | `hawkeye-print-pc-v2.1.8.exe` | 20.06 MB | Free Gateway & Preview + Trial / Optional Pro | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-v2.1.8.exe) |
+| **🛜 OpenWrt / GL.iNet / iStoreOS LuCI Plugin** | `v1.4.8-1` | `luci-app-hawkeye-gateway_1.4.8-1_all.ipk` | 97 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) |
+| **🗄️ Synology / FnOS / Docker NAS Gateway** | `v1.4.8` | `hawkeye-gateway-nas.zip` | 84 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-nas.zip) |
+| **💻 macOS / Windows / Linux Script Gateway** | `v1.4.8` | `hawkeye-gateway-pc.zip` | 86 KB | **100% Freeware** (1-Click Auto-Update) | [Download from Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-pc.zip) |
 
 Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt). Full release history: [hawkeyecopy.com/changelog.html](https://hawkeyecopy.com/changelog.html).
 
@@ -77,10 +78,10 @@ Verify download integrity with [`SHA256SUMS.txt`](SHA256SUMS.txt). Full release 
 
 ## 📚 Companion Documentation (Bilingual CN / EN)
 
-- 🖥️ [**Pure-Rust Windows PC Client Guide (v2.0.9 Installer / Portable / USB Printer Sharing)**](docs/windows-client.md#english)
-- 🛜 [**OpenWrt / iStoreOS Router LuCI Plugin Installation Guide (v1.4.0-1)**](docs/gateway-openwrt.md#english)
-- 🗄️ [**Synology / FnOS / QNAP / Docker NAS Gateway Deployment Guide (v1.4.0)**](docs/gateway-nas-docker.md#english)
-- 💻 [**macOS / Windows / Linux Lightweight Gateway Script Guide (v1.4.0)**](docs/gateway-pc-mac.md#english)
+- 🖥️ [**Pure-Rust Windows PC Client Guide (v2.1.8 Installer / Portable / USB Printer Sharing)**](docs/windows-client.md#english)
+- 🛜 [**OpenWrt / iStoreOS Router LuCI Plugin Installation Guide (v1.4.8-1)**](docs/gateway-openwrt.md#english)
+- 🗄️ [**Synology / FnOS / QNAP / Docker NAS Gateway Deployment Guide (v1.4.8)**](docs/gateway-nas-docker.md#english)
+- 💻 [**macOS / Windows / Linux Lightweight Gateway Script Guide (v1.4.8)**](docs/gateway-pc-mac.md#english)
 - 🖨️ [**Supported Printer Brands & LAN 9100 / 631 Troubleshooting**](docs/supported-printers.md#english)
 - ❓ [**Frequently Asked Questions & Technical Wiki (FAQ)**](docs/faq.md#english)
 - 🔒 [**Security, Privacy & SHA-256 Verification Guide**](SECURITY_AND_PRIVACY.md#english)

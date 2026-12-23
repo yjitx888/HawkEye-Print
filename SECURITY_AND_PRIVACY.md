@@ -1,7 +1,7 @@
 # 🔒 隐私安全承诺与安装包校验指南 | Security, Privacy & Integrity Verification
 
 > **简体中文** | [English](#english)  
-> 官方多语言隐私政策全文（20 语种，最后更新 2026-12-20） / Official 20-Language Privacy Policy: [https://hawkeyecopy.com/privacy-policy.html](https://hawkeyecopy.com/privacy-policy.html)
+> 官方多语言隐私政策全文（20 语种，最后更新 2026-12-24） / Official 20-Language Privacy Policy: [https://hawkeyecopy.com/privacy-policy.html](https://hawkeyecopy.com/privacy-policy.html)
 
 ---
 
@@ -22,14 +22,14 @@
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.0.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.0.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.13.9.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.1.8.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.1.8.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.15.4.apk
 ```
 ```bash
 # macOS / Linux
 shasum -a 256 hawkeye-gateway-pc.zip
-sha256sum luci-app-hawkeye-gateway_1.4.0-1_all.ipk
+sha256sum luci-app-hawkeye-gateway_1.4.8-1_all.ipk
 ```
 
 ### 3. 安全问题反馈
@@ -47,21 +47,21 @@ sha256sum luci-app-hawkeye-gateway_1.4.0-1_all.ipk
 - **📷 Optional Camera Permission (`CAMERA`) & Offline Document Scanning**: Camera access is requested strictly on demand only when you open the built-in AI Exam & Document Scanner to photograph paper pages, detect edges, flatten curved sheets, and remove shadows 100% locally. **No background capture and zero image uploads.** HD image and multi-page PDF exports use Android's zero-permission `MediaStore`, SAF (`CreateDocument`), and `FileProvider` without requesting broad external storage or location permissions.
 - **🚫 Zero Ads & Zero Tracking SDKs**: No third-party ad networks, no forced account sign-in; complies with Google Play Data Safety (zero personal data collected, zero third-party data sharing).
 - **☁️ Optional Remote Print Relay**: When you actively use Remote Print, 600/1200 DPI compressed raster chunks are encrypted and transiently relayed in memory to your own 6-digit paired Home Gateway—**never persisted on any cloud server**.
-- **🔑 Isolated Home Gateways & Verified Auto-Update**: Collision-checked 6-digit pairing codes keep every home gateway isolated on your own LAN; gateway v1.4.0 self-updates enforce CRC32 + SHA-256 verification before applying.
+- **🔑 Isolated Home Gateways & Verified Auto-Update**: Collision-checked 6-digit pairing codes keep every home gateway isolated on your own LAN; gateway v1.4.8 self-updates enforce CRC32 + SHA-256 verification before applying.
 
 ### 2. Official Binary Integrity Verification (SHA-256)
 Verify every downloaded package against [`SHA256SUMS.txt`](SHA256SUMS.txt) before installation:
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.0.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.0.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.13.9.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.1.8.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.1.8.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.15.4.apk
 ```
 ```bash
 # macOS / Linux
 shasum -a 256 hawkeye-gateway-pc.zip
-sha256sum luci-app-hawkeye-gateway_1.4.0-1_all.ipk
+sha256sum luci-app-hawkeye-gateway_1.4.8-1_all.ipk
 ```
 
 ### 3. Security Contact

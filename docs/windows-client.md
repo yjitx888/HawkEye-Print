@@ -1,4 +1,4 @@
-# 🖥️ 纯 Rust 原生 Windows 电脑客户端使用指南 | Pure-Rust Windows PC Client Guide (v2.0.9)
+# 🖥️ 纯 Rust 原生 Windows 电脑客户端使用指南 | Pure-Rust Windows PC Client Guide (v2.1.8)
 
 > [简体中文](#中文版) | [English](#english)
 
@@ -15,10 +15,10 @@
 
 | 版本 | 文件名 | 大小 | 推荐场景 | 下载地址 |
 | :--- | :--- | :---: | :--- | :--- |
-| **官方安装版（推荐家用）** | `hawkeye-print-pc-setup-v2.0.9.exe` | 25.81 MB | 含标准多语言安装向导、桌面快捷方式、可选「开机自启托盘当网关」及 Windows 标准卸载 | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-setup-v2.0.9.exe) · [仓库内文件](../downloads/windows/hawkeye-print-pc-setup-v2.0.9.exe) |
-| **免安装绿色版（推荐办公/U盘）** | `hawkeye-print-pc-v2.0.9.exe` | 19.59 MB | 独立单文件 `.exe`，免安装、不写注册表，适合公司电脑或 U 盘随身携带 | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-v2.0.9.exe) · [仓库内文件](../downloads/windows/hawkeye-print-pc-v2.0.9.exe) |
+| **官方安装版（推荐家用）** | `hawkeye-print-pc-setup-v2.1.8.exe` | 26.32 MB | 含标准多语言安装向导、桌面快捷方式、可选「开机自启托盘当网关」及 Windows 标准卸载 | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-setup-v2.1.8.exe) · [仓库内文件](../downloads/windows/hawkeye-print-pc-setup-v2.1.8.exe) |
+| **免安装绿色版（推荐办公/U盘）** | `hawkeye-print-pc-v2.1.8.exe` | 20.06 MB | 独立单文件 `.exe`，免安装、不写注册表，适合公司电脑或 U 盘随身携带 | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-v2.1.8.exe) · [仓库内文件](../downloads/windows/hawkeye-print-pc-v2.1.8.exe) |
 
-### 2. 核心功能亮点（v2.0.9）
+### 2. 核心功能亮点（v2.1.8）
 - **3.4× 极速「AI智能优化」引擎（AVX2+FMA+Winograd）**：与手机端 1:1 对齐 5 阶段流水线，整页高清试卷耗时直降至 **≈3.5 秒**；1:1 移植物理逆透射**去水印 V4** 旗舰引擎。
 - **极致轻量化与高帧交互**：Win32 系统字体零拷贝共享内存映射，启动仅 **≈63 MB**，最小化托盘网关常驻仅 **≈5 MB**；全界面 60+ FPS 丝滑缩放拖拽。
 - **全格式拖拽即打**：支持 `PDF`、`Word/Excel/PPT`、邮件/网页账单（`.eml/.msg/.mhtml/.html`）、多页传真 TIFF、SVG 及 WebP/HEIC/AVIF；完整覆盖 9 种标准纸张、多纸盒与出纸口。
@@ -44,10 +44,10 @@ Both editions have **100% identical features** and include a 1-click in-app self
 
 | Edition | Filename | Size | Best For | Download |
 | :--- | :--- | :---: | :--- | :--- |
-| **Official Installer (Recommended for Home)** | `hawkeye-print-pc-setup-v2.0.9.exe` | 25.81 MB | Multi-language setup wizard, Desktop/Start Menu shortcuts, optional boot auto-start as Home Gateway & standard Windows uninstaller | [Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-setup-v2.0.9.exe) · [Repo](../downloads/windows/hawkeye-print-pc-setup-v2.0.9.exe) |
-| **Portable Single-File (Recommended for Office/USB)** | `hawkeye-print-pc-v2.0.9.exe` | 19.59 MB | Single standalone `.exe`, zero installation, zero registry writes, ideal for work PCs or USB sticks | [Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-v2.0.9.exe) · [Repo](../downloads/windows/hawkeye-print-pc-v2.0.9.exe) |
+| **Official Installer (Recommended for Home)** | `hawkeye-print-pc-setup-v2.1.8.exe` | 26.32 MB | Multi-language setup wizard, Desktop/Start Menu shortcuts, optional boot auto-start as Home Gateway & standard Windows uninstaller | [Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-setup-v2.1.8.exe) · [Repo](../downloads/windows/hawkeye-print-pc-setup-v2.1.8.exe) |
+| **Portable Single-File (Recommended for Office/USB)** | `hawkeye-print-pc-v2.1.8.exe` | 20.06 MB | Single standalone `.exe`, zero installation, zero registry writes, ideal for work PCs or USB sticks | [Releases](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-v2.1.8.exe) · [Repo](../downloads/windows/hawkeye-print-pc-v2.1.8.exe) |
 
-### 2. Key Highlights (v2.0.9)
+### 2. Key Highlights (v2.1.8)
 - **3.4x Faster "AI Optimize" (AVX2+FMA+Winograd)**: 1:1 mobile-parity 5-stage super-resolution & vector stroke reconstruction (≈3.5s per full page) + Physical De-Watermark V4 engine.
 - **Ultra-Low Memory & 60+ FPS UI**: Zero-copy Win32 memory-mapped system fonts (≈63 MB idle RAM, ≈5 MB minimized tray gateway standby) and silky smooth panning/zooming.
 - **Universal Drag-and-Drop**: Prints `PDF`, `Word/Excel/PPT`, email/web invoices (`.eml/.msg/.mhtml/.html`), multi-page CCITT G4 Fax TIFF, vector SVG, and WebP/HEIC/AVIF across all 9 standard paper sizes, Input Trays & Output Bins.

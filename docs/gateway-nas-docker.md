@@ -1,4 +1,4 @@
-# 🗄️ 群晖 / 飞牛 / Docker NAS 网关指南 | Synology, FnOS & Docker NAS Gateway Guide (`v1.4.0`)
+# 🗄️ 群晖 / 飞牛 / Docker NAS 网关指南 | Synology, FnOS & Docker NAS Gateway Guide (`v1.4.8`)
 
 > [简体中文](#中文版) | [English](#english)
 
@@ -11,7 +11,7 @@
 > 适用系统：**群晖 Synology DSM**、**飞牛私有云 fnOS**、**威联通 QNAP**、**绿联 UGOS**、**极空间**、**TrueNAS**、**Unraid**、**CasaOS** 及任意 Linux 主机。
 
 ### 1. 下载官方 NAS 网关包
-- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `57 KB` · `v1.4.0`）
+- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `84 KB` · `v1.4.8`）
 - **内含文件**：`lasersharp_gateway.py`、`docker-compose.yml`、`Dockerfile`、`start_nas_background.sh` / `stop_nas_background.sh` 及中英部署说明。
 
 ### 2. 三种部署方式（任选其一）
@@ -37,7 +37,7 @@
 > Supports **Synology DSM**, **QNAP**, **TrueNAS**, **Unraid**, **FnOS**, **CasaOS**, and any **Linux / Docker** server.
 
 ### 1. Download Official NAS & Docker Package
-- **Package**: [`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip) ([In-Repo Copy](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `57 KB` · `v1.4.0`)
+- **Package**: [`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-nas.zip) ([In-Repo Copy](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `84 KB` · `v1.4.8`)
 - **Includes**: `lasersharp_gateway.py` (zero external Python dependencies), `docker-compose.yml`, `Dockerfile`, and `start_nas_background.sh` / `stop_nas_background.sh`.
 
 ### 2. Three Deployment Methods
@@ -52,4 +52,4 @@
   ```
 
 ### 3. Get Your 6-Digit Pairing Code & Auto-Update
-Open `http://YOUR_NAS_IP:19180` in any LAN browser to view your **6-digit pairing code** & QR card, bind a static printer IP if desired, and use the built-in 1-click self-updater (`v1.4.0`) whenever new versions release.
+Open `http://YOUR_NAS_IP:19180` in any LAN browser to view your **6-digit pairing code** & QR card, bind a static printer IP if desired, and use the built-in 1-click self-updater (`v1.4.8`) whenever new versions release.

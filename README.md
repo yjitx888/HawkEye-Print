@@ -7,7 +7,7 @@
     <a href="https://yingyandayin.com"><img src="https://img.shields.io/badge/中文官网-yingyandayin.com-2563EB?style=for-the-badge" alt="中文官网" /></a>
     <a href="https://hawkeyecopy.com"><img src="https://img.shields.io/badge/Global_Site-hawkeyecopy.com-0EA5E9?style=for-the-badge" alt="Global Site" /></a>
     <a href="https://play.google.com/store/apps/details?id=com.hawkeye.print"><img src="https://img.shields.io/badge/Google_Play-com.hawkeye.print-10B981?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
-    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/最新下载-v1.13.9_Releases-F59E0B?style=for-the-badge" alt="GitHub Releases" /></a>
+    <a href="https://github.com/yjitx888/HawkEye-Print/releases/latest"><img src="https://img.shields.io/badge/最新下载-v1.15.4_Releases-F59E0B?style=for-the-badge" alt="GitHub Releases" /></a>
   </p>
 
   <p>
@@ -23,34 +23,35 @@
   <img src="assets/cn/hero-600dpi-compare.png" alt="150 DPI 模糊锯齿 vs 鹰眼打印 600/1200 DPI 刀刻级高清对比" width="100%" />
 </div>
 
-## 🌟 核心亮点一览（Android v1.13.9 / 纯 Rust Windows PC v2.0.9 / 网关 v1.4.0）
+## 🌟 核心亮点一览（Android v1.15.4 / 纯 Rust Windows PC v2.1.8 / 网关 v1.4.8）
 
-彻底解决手机无线打印、小程序打印在兄弟（Brother）、惠普（HP）、佳能（Canon）、爱普生（Epson）、奔图（Pantum）、施乐、京瓷等打印机上的**「字迹模糊、文字边缘严重锯齿、笔画发虚断裂、拍照试卷阴暗有阴影、Word 变字体串行、A3/三栏试卷缩印字太小、老式打印机无法异地远程打印」**等痛点：
+彻底解决手机无线打印、小程序打印在兄弟（Brother）、惠普（HP）、佳能（Canon）、爱普生（Epson）、奔图（Pantum）、富士施乐（Fuji Xerox）、京瓷等打印机上的**「字迹模糊、文字边缘严重锯齿、0.25pt 极细线与浅彩细线断墨、彩喷打多页 PDF 降为 300DPI、喷墨双面反面倒置、拍照试卷阴暗有阴影、Word 变字体串行、A3/三栏试卷缩印字太小、老式打印机无法异地远程打印」**等痛点：
 
-- **📷 全新离线 AI 试卷与文档扫描仪（Android v1.13.9 重磅新增）**：100% 本地离线运算（零上传），内置实时自动寻边追踪、单拍/连拍与自动抓拍、**2D 曲面网格展平**（根治卷曲练习册波浪文字与下划线倾斜）、**混合光无痕去阴影净白**（白天/台灯强影下彻底净白纸底，完整保留彩边、插图与黄/粉浅色提示框且 0 竖缝杂点）；6 档专属成片模式 + 8 控制点 3×放大镜微调 + 2≈3 秒极速出片，支持一键 600 DPI 直打及 Pro 高清存图 / 拼长图 / 导多页 PDF。
-- **🖨️ 原生 600 / 1200 DPI 1-Bit 电脑级激光点阵直出**：绕过手机系统默认打印服务与小程序的 150–300 DPI 灰度重采样，直接经局域网 `TCP 9100 (RAW/PJL)` 或 `631 (IPP)` 端口直驱打印机，落纸锐利度等同电脑 USB 数据线直连，并显著减少无意义碳粉散点。
+- **🎨 全系无线彩喷多页 PDF 满血 600DPI 高精原彩 + 自动双面翻转校准（v1.15.4 / PC v2.1.8 / 网关 v1.4.8 最新升级）**：全面解锁 Brother `DCP-T436W / T420W / T720DW`、爱普生 `WF-7845 / L系列`、佳能、惠普等无线墨仓/彩喷开启「高精·600DPI」打印多页 PDF 时的满血 600DPI 原彩逐张输出，并支持喷墨直连防误入清洁保护与自动双面长边/短边方向精准翻转。
+- **🖨️ 原生 600 / 1200 DPI 电脑级激光点阵直出 + 0.25pt 极细线防断墨 & 富士施乐 IPP 1.1 兼容**：绕过手机系统默认打印服务与小程序的 150–300 DPI 灰度重采样，直接经局域网 `TCP 9100` 或 `IPP 631` 直驱打印机，落纸锐利度等同电脑 USB 直连；新增 0.25pt 极细黑线与浅彩几何细线防断墨引擎，并彻底解决富士施乐 `DocuPrint P355 d` 等 IPP 1.1 激光机打印多页 PDF 的连接中断问题。
+- **📷 14 种纸张与 4R/5R/L 相纸无白边冲印 + 1:1 证件照自动排版 + 离线 AI 试卷扫描仪**：完整支持 14 种办公/公文 16 开/相纸规格（6寸 4R / 7寸 5R / 5寸 L判 / 明信片 / 正度与大度 16开 / A4 / A5 / A6 / B5 / A3 / Letter / Legal / Executive）及 1:1 毫米级一寸/二寸证件照排版；内置 100% 本地离线 AI 试卷扫描仪（自动寻边、2D 曲面网格展平、混合光无痕去阴影净白，2≈3 秒极速出片）。
 - **✨ 端侧「AI智能优化」超分重建 & 物理逆透射去水印 V4 旗舰引擎**：Android 与纯 Rust Windows 电脑端 1:1 对齐！手机端离线 Vulkan / 电脑端 AVX2+FMA+Winograd 3.4× 加速（整页高清 AI 优化仅 ≈3.5 秒），精准攻克暗光/暖光拍照大面积平铺水印与穿字灰块，100% 保护红章、彩色批注与细笔画；支持多页自由选页范围与三级持久缓存秒翻。
-- **📐 A3 / 8 开双栏试卷拆 A4 + 省纸 1/2/4 合一拼版 + 9 种标准纸张与纸盒/出纸口**：4 层智能防切字寻缝拆分与**骑马订页序还原（`4|1`, `2|3` → `1, 2, 3, 4`）**、手动框选 2/3 页、单页原位擦除批注、每页 1/2/4 版省纸排版、全系 9 种纸张（A4 / Letter / Legal / Executive / A5 / B5 / A6 面单 / 16开 / A3）及多纸盒与出纸口选择。
+- **📐 A3 / 8 开双栏试卷拆 A4 + 省纸 1/2/4 合一拼版 + 多纸盒/出纸口**：4 层智能防切字寻缝拆分与**骑马订页序还原（`4|1`, `2|3` → `1, 2, 3, 4`）**、手动框选 2/3 页、单页原位擦除批注、每页 1/2/4 版省纸排版及多纸盒与出纸口选择。
 - **📧 邮件与网页账单直打 + 全格式兼容 & Word 1:1 矢量还原**：原生支持 `.eml`、Outlook `.msg`、`.mhtml`、`.html` 电子发票/登机牌直打（保留退货二维码并自动合并附件）、多页传真 TIFF (CCITT G4)、矢量 SVG/SVGZ、透明底 WebP/PNG 白底合成及 Word 开源兼容字库本地 1:1 排版。
-- **⚡ 纯 Rust 原生 Windows 电脑端 v2.0.9**：零运行库依赖秒启，空窗内存仅 **≈63 MB**、最小化托盘网关常驻仅 **≈5 MB**，60+ FPS 满帧丝滑缩放，内置 10 国语言与端内进度条一键自升级。
-- **☁️ 4G / 5G 异地远程云打印 v2 极速架构（提速 8≈20× · 四大永久免费网关）**：无需公网 IP 与端口映射！支持 **家人/闲置手机、Windows 电脑客户端（含纯 USB 老打印机共享）、群晖/飞牛 fnOS 等 NAS、OpenWrt/iStoreOS 软路由（v1.4.0 支持在线一键升级）**四大 100% 永久免费网关，跨节点断点续传不掉线。
+- **⚡ 纯 Rust 原生 Windows 电脑端 v2.1.8**：零运行库依赖秒启，空窗内存仅 **≈63 MB**、最小化托盘网关常驻仅 **≈5 MB**，60+ FPS 满帧丝滑缩放，内置 10 国语言与 SHA-256 校验一键自升级。
+- **☁️ 4G / 5G 异地远程云打印 E2EE v3 端到端加密架构（四大永久免费网关）**：无需公网 IP 与端口映射！采用端到端加密分片直传（云端零存储文档），支持 **家人/闲置手机、Windows 电脑客户端（含纯 USB 老打印机共享）、群晖/飞牛 fnOS 等 NAS、OpenWrt 23.05/24.10 软路由（v1.4.8 支持在线一键升级）**四大 100% 永久免费网关。
 
 ---
 
 ## 📦 官方成品文件一键下载
 
 > **提示**：**全部家中远程打印网关插件/工具包** 与 **客户端本机网关/预览功能** 均 **100% 永久免费、免登录注册**；Android 与纯 Rust Windows 电脑端均提供每日免费打印额度与 10 页远程打印免费试用。  
-> 强烈推荐优先通过 **[GitHub Releases (v1.13.9)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** 获取高速直链，也可直接在仓库 [`downloads/`](downloads/) 目录中下载。
+> 强烈推荐优先通过 **[GitHub Releases (v1.15.4)](https://github.com/yjitx888/HawkEye-Print/releases/latest)** 获取高速直链，也可直接在仓库 [`downloads/`](downloads/) 目录中下载。
 
 | 平台 / 组件 | 版本 | 文件名 | 大小 | 授权方式 | 直链下载 | 配套教程 |
 | :--- | :---: | :--- | :---: | :---: | :--- | :--- |
-| **📱 Android 手机端 · 中国官网版** | `v1.13.9` | `hawkeye-print-cn-v1.13.9.apk` | 11.56 MB | 网关永久免费 + 每日免费额度 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-cn-v1.13.9.apk) · [仓库内文件](downloads/android/hawkeye-print-cn-v1.13.9.apk) | [官方网站](https://yingyandayin.com) |
-| **📱 Android 手机端 · Google Play 国际版** | `v1.13.9` | `com.hawkeye.print` | Play 分发 | 21 国语言 · 免费额度 + 一次性买断 | [前往 Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) | [Global Site](https://hawkeyecopy.com) |
-| **🖥️ Windows 电脑端 · 官方安装版 (纯 Rust)** | `v2.0.9` | `hawkeye-print-pc-setup-v2.0.9.exe` | 25.81 MB | 网关/预览永久免费 + 免费试用 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-setup-v2.0.9.exe) · [仓库内文件](downloads/windows/hawkeye-print-pc-setup-v2.0.9.exe) | [Windows 指南](docs/windows-client.md) |
-| **💼 Windows 电脑端 · 免安装绿色版 (纯 Rust)** | `v2.0.9` | `hawkeye-print-pc-v2.0.9.exe` | 19.59 MB | 网关/预览永久免费 + 免费试用 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-print-pc-v2.0.9.exe) · [仓库内文件](downloads/windows/hawkeye-print-pc-v2.0.9.exe) | [Windows 指南](docs/windows-client.md) |
-| **🛜 OpenWrt / iStoreOS 软路由插件** | `v1.4.0-1` | `luci-app-hawkeye-gateway_1.4.0-1_all.ipk` | 57 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/luci-app-hawkeye-gateway_1.4.0-1_all.ipk) · [仓库内文件](downloads/openwrt/luci-app-hawkeye-gateway_1.4.0-1_all.ipk) | [OpenWrt 指南](docs/gateway-openwrt.md) |
-| **🗄️ 群晖 / 飞牛 fnOS / Docker NAS 网关包** | `v1.4.0` | `hawkeye-gateway-nas.zip` | 57 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-nas.zip) · [仓库内文件](downloads/nas-docker/hawkeye-gateway-nas.zip) | [NAS/Docker 指南](docs/gateway-nas-docker.md) |
-| **💻 Mac / Windows 轻量远程网关脚本包** | `v1.4.0` | `hawkeye-gateway-pc.zip` | 56 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.13.9/hawkeye-gateway-pc.zip) · [仓库内文件](downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) | [PC/Mac 网关指南](docs/gateway-pc-mac.md) |
+| **📱 Android 手机端 · 中国官网版** | `v1.15.4` | `hawkeye-print-cn-v1.15.4.apk` | 11.34 MB | 网关永久免费 + 每日免费额度 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-cn-v1.15.4.apk) · [仓库内文件](downloads/android/hawkeye-print-cn-v1.15.4.apk) | [官方网站](https://yingyandayin.com) |
+| **📱 Android 手机端 · Google Play 国际版** | `v1.15.4` | `com.hawkeye.print` | Play 分发 | 21 国语言 · 免费额度 + 一次性买断 | [前往 Google Play](https://play.google.com/store/apps/details?id=com.hawkeye.print) | [Global Site](https://hawkeyecopy.com) |
+| **🖥️ Windows 电脑端 · 官方安装版 (纯 Rust)** | `v2.1.8` | `hawkeye-print-pc-setup-v2.1.8.exe` | 26.32 MB | 网关/预览永久免费 + 免费试用 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-setup-v2.1.8.exe) · [仓库内文件](downloads/windows/hawkeye-print-pc-setup-v2.1.8.exe) | [Windows 指南](docs/windows-client.md) |
+| **💼 Windows 电脑端 · 免安装绿色版 (纯 Rust)** | `v2.1.8` | `hawkeye-print-pc-v2.1.8.exe` | 20.06 MB | 网关/预览永久免费 + 免费试用 / 可选 Pro | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-print-pc-v2.1.8.exe) · [仓库内文件](downloads/windows/hawkeye-print-pc-v2.1.8.exe) | [Windows 指南](docs/windows-client.md) |
+| **🛜 OpenWrt / iStoreOS 软路由插件** | `v1.4.8-1` | `luci-app-hawkeye-gateway_1.4.8-1_all.ipk` | 97 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) · [仓库内文件](downloads/openwrt/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) | [OpenWrt 指南](docs/gateway-openwrt.md) |
+| **🗄️ 群晖 / 飞牛 fnOS / Docker NAS 网关包** | `v1.4.8` | `hawkeye-gateway-nas.zip` | 84 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-nas.zip) · [仓库内文件](downloads/nas-docker/hawkeye-gateway-nas.zip) | [NAS/Docker 指南](docs/gateway-nas-docker.md) |
+| **💻 Mac / Windows 轻量远程网关脚本包** | `v1.4.8` | `hawkeye-gateway-pc.zip` | 86 KB | **永久免费**（支持一键在线升级） | [Releases 下载](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/hawkeye-gateway-pc.zip) · [仓库内文件](downloads/pc-mac-gateway/hawkeye-gateway-pc.zip) | [PC/Mac 网关指南](docs/gateway-pc-mac.md) |
 
 > 🔒 所有官方安装包均提供完整 SHA-256 校验值，详见 [`SHA256SUMS.txt`](SHA256SUMS.txt) 与 [`SECURITY_AND_PRIVACY.md`](SECURITY_AND_PRIVACY.md)。完整版本更新日志见 [yingyandayin.com/changelog.html](https://yingyandayin.com/changelog.html)。
 
@@ -80,10 +81,10 @@
 
 ## 📚 详细配套文档目录
 
-- 🖥️ [**Windows 电脑全功能客户端使用说明（纯 Rust v2.0.9 安装版 / 绿色版 / USB 打印机共享）**](docs/windows-client.md)
-- 🛜 [**OpenWrt / iStoreOS 软路由插件安装与 LuCI 配置指南 (v1.4.0-1)**](docs/gateway-openwrt.md)
-- 🗄️ [**群晖 Synology / 飞牛 fnOS / 威联通 / 绿联 / Docker NAS 部署教程 (v1.4.0)**](docs/gateway-nas-docker.md)
-- 💻 [**Mac / Windows / Linux 轻量远程打印网关脚本包使用说明 (v1.4.0)**](docs/gateway-pc-mac.md)
+- 🖥️ [**Windows 电脑全功能客户端使用说明（纯 Rust v2.1.8 安装版 / 绿色版 / USB 打印机共享）**](docs/windows-client.md)
+- 🛜 [**OpenWrt / iStoreOS 软路由插件安装与 LuCI 配置指南 (v1.4.8-1)**](docs/gateway-openwrt.md)
+- 🗄️ [**群晖 Synology / 飞牛 fnOS / 威联通 / 绿联 / Docker NAS 部署教程 (v1.4.8)**](docs/gateway-nas-docker.md)
+- 💻 [**Mac / Windows / Linux 轻量远程打印网关脚本包使用说明 (v1.4.8)**](docs/gateway-pc-mac.md)
 - 🖨️ [**支持打印机品牌机型清单 & 局域网 9100 / 631 连接排障**](docs/supported-printers.md)
 - ❓ [**常见问题与技术百科 (FAQ)**](docs/faq.md)
 - 🔒 [**隐私安全承诺与安装包 SHA-256 校验指南**](SECURITY_AND_PRIVACY.md)
