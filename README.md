@@ -107,8 +107,8 @@
 - **🇨🇳 中文官方网站**：[https://yingyandayin.com](https://yingyandayin.com)（[更新日志](https://yingyandayin.com/changelog.html)）
 - **🌍 国际官方网站**：[https://hawkeyecopy.com](https://hawkeyecopy.com)（[Privacy Policy](https://hawkeyecopy.com/privacy-policy.html) · [Changelog](https://hawkeyecopy.com/changelog.html)）
 - **📲 Google Play 商店**：[https://play.google.com/store/apps/details?id=com.hawkeye.print](https://play.google.com/store/apps/details?id=com.hawkeye.print)
-- **✈️ 官方 Telegram 交流群**：[https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1)
 - **🐧 官方技术支持与交流 QQ 群**：`740202108`（鹰眼打印交流群）
+- **✈️ 官方 Telegram 交流群**：[https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1)
 - **📧 官方支持邮箱**：`support@hawkeyecopy.com`
 - **🐞 问题反馈与打印机型号适配建议**：欢迎在本仓库 [Issues](https://github.com/yjitx888/HawkEye-Print/issues) 提交您的打印机型号、固件信息与使用建议！
 

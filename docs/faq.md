@@ -29,7 +29,9 @@
 **不是**。鹰眼打印 (HawkEye Print) 为闭源商业软件，本公开仓库仅用于产品宣传、中英双语教程、支持机型百科以及官方成品安装包 / 免费网关分发与 SHA-256 校验，不含任何源代码。详见 [LICENSE](../LICENSE)。
 
 ### Q6：如何获取技术支持？
-- 🇨🇳 中文官网：[https://yingyandayin.com](https://yingyandayin.com) ｜ ✈️ Telegram 群：[https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1) ｜ 🐧 QQ 群：`740202108`
+- 🇨🇳 中文官网：[https://yingyandayin.com](https://yingyandayin.com)
+- 🐧 官方交流 QQ 群：`740202108`
+- ✈️ 官方 Telegram 交流群：[https://t.me/+XzgeGtfvDbZlNGE1](https://t.me/+XzgeGtfvDbZlNGE1)
 - 🌍 国际官网：[https://hawkeyecopy.com](https://hawkeyecopy.com) ｜ 📧 `support@hawkeyecopy.com` ｜ 🐞 [GitHub Issues](https://github.com/yjitx888/HawkEye-Print/issues)
 
 ---
