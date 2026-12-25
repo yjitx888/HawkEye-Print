@@ -1,6 +1,6 @@
-685847e3d31c458898e06a7a9bfdd8254bfca08c95a44e8c87c08ef1e81fee66  hawkeye-print-pc-setup-v2.2.0.exe
-058f91faa8c39569f563038de80b3894110e6bf2f387b62b17d464952afec47c  hawkeye-print-pc-v2.2.0.exe
-c0e8fe6e6f60110a2f555afec7975dbe1c0c106b5dba33184962ff0e670c55e9  hawkeye-print-cn-v1.16.0.apk
-581442348bf137fdfa6107ef344b95bbab1a7a4f66588d83c73618c0435d3a6f  luci-app-hawkeye-gateway_1.4.9-1_all.ipk
-47b214705c4f48b518106501f840a095468e10a1a8166f8d61808601c47a4448  hawkeye-gateway-nas.zip
-36ab9436eff2279a61b729d405eef45d9b59554c3fea47b58d542575418515e0  hawkeye-gateway-pc.zip
+dbe3a5c047b3516915bd938d32cb155e7d3d6ccde6a88aab8dae79dd382bdc39  hawkeye-print-pc-setup-v2.2.1.exe
+05b2504f52955466048ba9fe33dfb850cac1b321f9112f346fbc87b71efed070  hawkeye-print-pc-v2.2.1.exe
+0d0081079991e570344fb31fa3592d028d6137184cc99584cb62ba58d49e3f46  hawkeye-print-cn-v1.16.1.apk
+3f822db61cc7a4f6a897f98140a9d5e49b2edbff2cf5e5010170fb60c1cecca5  luci-app-hawkeye-gateway_1.5.0-1_all.ipk
+ae72a42642e1282ee9b9f5748c2a6f51da1a5a340ef38828ec6e28db4fd48e0a  hawkeye-gateway-nas.zip
+9d5669c75573a39589a4d3bd204075d3048338d3ce7beac782dce6d2feaff467  hawkeye-gateway-pc.zip
