@@ -22,14 +22,14 @@
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.1.8.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.1.8.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.15.4.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.2.7.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.2.7.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.0.apk
 ```
 ```bash
 # macOS / Linux
 shasum -a 256 hawkeye-gateway-pc.zip
-sha256sum luci-app-hawkeye-gateway_1.4.8-1_all.ipk
+sha256sum luci-app-hawkeye-gateway_1.5.6-1_all.ipk
 ```
 
 ### 3. 安全问题反馈
@@ -54,14 +54,14 @@ Verify every downloaded package against [`SHA256SUMS.txt`](SHA256SUMS.txt) befor
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.1.8.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.1.8.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.15.4.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.2.7.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.2.7.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.0.apk
 ```
 ```bash
 # macOS / Linux
 shasum -a 256 hawkeye-gateway-pc.zip
-sha256sum luci-app-hawkeye-gateway_1.4.8-1_all.ipk
+sha256sum luci-app-hawkeye-gateway_1.5.6-1_all.ipk
 ```
 
 ### 3. Security Contact

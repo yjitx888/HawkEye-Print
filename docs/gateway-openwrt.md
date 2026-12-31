@@ -1,4 +1,4 @@
-# 🛜 OpenWrt / iStoreOS 软路由插件指南 | OpenWrt Router LuCI Plugin Guide (`v1.4.8-1`)
+# 🛜 OpenWrt / iStoreOS 软路由插件指南 | OpenWrt Router LuCI Plugin Guide (`v1.5.6-1`)
 
 > [简体中文](#中文版) | [English](#english)
 
@@ -7,21 +7,21 @@
 <a id="中文版"></a>
 ## 🇨🇳 简体中文
 
-> **97 KB 极致轻量 · 全架构通用 (`all.ipk`) · 100% 永久免费 · 支持 LuCI 在线一键自动升级 · 365 天 × 24 小时零额外功耗值守**  
+> **120 KB 极致轻量 · 全架构通用 (`all.ipk`) · 100% 永久免费 · 支持 LuCI 在线一键自动升级 · 365 天 × 24 小时零额外功耗值守**  
 > 无需安装臃肿的 CUPS 套件，不占路由器宝贵闪存，只要家里路由器不断电，4G/5G 异地远程打印永不掉线！
 
 ### 1. 插件下载与环境要求
-- **安装包下载**：[`luci-app-hawkeye-gateway_1.4.8-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/luci-app-hawkeye-gateway_1.4.8-1_all.ipk)（[仓库内文件](../downloads/openwrt/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) · `97 KB`）
+- **安装包下载**：[`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.0/luci-app-hawkeye-gateway_1.5.6-1_all.ipk)（[仓库内文件](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`）
 - **兼容架构**：全架构通用 (`all.ipk`)，支持 `x86_64`、`ARM64 / aarch64`、`ARMv7`、`MIPS`、`MT7621`、`GL.iNet`、`iStoreOS`、`ImmortalWrt` 等各类 OpenWrt 固件。
 - **最小依赖**：仅需极简 `python3-light`（零第三方 Python 依赖）。
 
 ### 2. 安装步骤（LuCI 网页端，无需敲命令）
-1. 下载 [`luci-app-hawkeye-gateway_1.4.8-1_all.ipk`](../downloads/openwrt/luci-app-hawkeye-gateway_1.4.8-1_all.ipk)。
+1. 下载 [`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk)。
 2. 登录路由器后台：**标准 OpenWrt** 进入 **【系统】→【软件包】→「上传软件包…」** 安装；**iStoreOS** 进入 **【iStore 商店】→【手动安装】** 拖入安装。
 3. （可选 SSH 安装）：
    ```sh
    opkg update && opkg install python3-light
-   opkg install /tmp/luci-app-hawkeye-gateway_1.4.8-1_all.ipk
+   opkg install /tmp/luci-app-hawkeye-gateway_1.5.6-1_all.ipk
    ```
 
 ### 3. 配置、获取 6 位配对码与在线一键升级
@@ -36,20 +36,20 @@
 <a id="english"></a>
 ## 🌍 English
 
-> **97 KB Ultra-Light · Universal `all.ipk` · 100% Freeware · 1-Click LuCI Online Auto-Update · 24/7 Zero-Extra-Power Standby**  
+> **120 KB Ultra-Light · Universal `all.ipk` · 100% Freeware · 1-Click LuCI Online Auto-Update · 24/7 Zero-Extra-Power Standby**  
 > No heavy CUPS stack, no port forwarding, no public IP—keep remote 600/1200 DPI printing always online on your home router!
 
 ### 1. Download & Requirements
-- **Package**: [`luci-app-hawkeye-gateway_1.4.8-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.15.4/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) ([In-Repo Copy](../downloads/openwrt/luci-app-hawkeye-gateway_1.4.8-1_all.ipk) · `97 KB`)
+- **Package**: [`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.0/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) ([In-Repo Copy](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`)
 - **Supported Architectures**: Architecture-independent (`all.ipk`) — works on `x86_64`, `ARM64/aarch64`, `ARMv7`, `MIPS`, `MT7621`, `GL.iNet`, `iStoreOS`, and `ImmortalWrt`.
 - **Minimal Dependency**: Only `python3-light` (zero third-party pip packages).
 
 ### 2. Installation (LuCI Web UI or SSH)
-1. Open LuCI → **System → Software → Upload Package…** and upload `luci-app-hawkeye-gateway_1.4.8-1_all.ipk` (or use **iStore → Manual Install** on iStoreOS).
+1. Open LuCI → **System → Software → Upload Package…** and upload `luci-app-hawkeye-gateway_1.5.6-1_all.ipk` (or use **iStore → Manual Install** on iStoreOS).
 2. Or install via SSH:
    ```sh
    opkg update && opkg install python3-light
-   opkg install /tmp/luci-app-hawkeye-gateway_1.4.8-1_all.ipk
+   opkg install /tmp/luci-app-hawkeye-gateway_1.5.6-1_all.ipk
    ```
 
 ### 3. Configuration, Pairing Code & 1-Click Auto-Update
