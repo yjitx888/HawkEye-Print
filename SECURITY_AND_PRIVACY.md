@@ -22,9 +22,9 @@
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.2.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.2.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.2.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.3.0.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.3.0.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.6.apk
 ```
 ```bash
 # macOS / Linux
@@ -54,9 +54,9 @@ Verify every downloaded package against [`SHA256SUMS.txt`](SHA256SUMS.txt) befor
 
 ```powershell
 # Windows PowerShell
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.2.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.2.9.exe
-Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.2.apk
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-setup-v2.3.0.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-pc-v2.3.0.exe
+Get-FileHash -Algorithm SHA256 .\hawkeye-print-cn-v1.18.6.apk
 ```
 ```bash
 # macOS / Linux

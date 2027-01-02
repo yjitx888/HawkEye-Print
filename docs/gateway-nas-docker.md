@@ -11,7 +11,7 @@
 > 适用系统：**群晖 Synology DSM**、**飞牛私有云 fnOS**、**威联通 QNAP**、**绿联 UGOS**、**极空间**、**TrueNAS**、**Unraid**、**CasaOS** 及任意 Linux 主机。
 
 ### 1. 下载官方 NAS 网关包
-- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.2/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `102 KB` · `v1.4.8`）
+- **下载文件**：[`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.6/hawkeye-gateway-nas.zip)（[仓库内文件](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `102 KB` · `v1.4.8`）
 - **内含文件**：`lasersharp_gateway.py`、`docker-compose.yml`、`Dockerfile`、`start_nas_background.sh` / `stop_nas_background.sh` 及中英部署说明。
 
 ### 2. 三种部署方式（任选其一）
@@ -37,7 +37,7 @@
 > Supports **Synology DSM**, **QNAP**, **TrueNAS**, **Unraid**, **FnOS**, **CasaOS**, and any **Linux / Docker** server.
 
 ### 1. Download Official NAS & Docker Package
-- **Package**: [`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.2/hawkeye-gateway-nas.zip) ([In-Repo Copy](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `102 KB` · `v1.4.8`)
+- **Package**: [`hawkeye-gateway-nas.zip`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.6/hawkeye-gateway-nas.zip) ([In-Repo Copy](../downloads/nas-docker/hawkeye-gateway-nas.zip) · `102 KB` · `v1.4.8`)
 - **Includes**: `lasersharp_gateway.py` (zero external Python dependencies), `docker-compose.yml`, `Dockerfile`, and `start_nas_background.sh` / `stop_nas_background.sh`.
 
 ### 2. Three Deployment Methods

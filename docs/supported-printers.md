@@ -16,7 +16,7 @@
 - **Epson 爱普生**：EcoTank 墨仓式 L 系列 / WorkForce 网络机型。
 - **Pantum 奔图 / Lenovo 联想 / Fuji Xerox 富士施乐 / Kyocera 京瓷 / Ricoh 理光 / Xiaomi 小米 / Huawei 华为** 等所有支持标准局域网 IPP (631) 或 RAW JetDirect (9100) 的打印机。
 
-> **纯 USB 老式打印机怎么用？** 将 USB 打印机插在家里的 Windows 电脑上并装好基础驱动，运行纯 Rust [**Windows 客户端 (v2.2.9)**](windows-client.md) 并开启永久免费的「本机作为家中网关」，即可让手机在局域网或 4G/5G 外网远程高清打印！
+> **纯 USB 老式打印机怎么用？** 将 USB 打印机插在家里的 Windows 电脑上并装好基础驱动，运行纯 Rust [**Windows 客户端 (v2.3.0)**](windows-client.md) 并开启永久免费的「本机作为家中网关」，即可让手机在局域网或 4G/5G 外网远程高清打印！
 
 ### 2. 局域网扫描不到打印机？快速排障指南
 1. **确认同一局域网**：手机与打印机连接在同一路由器/光猫下（勿连接访客 Wi-Fi 或开启 AP 隔离的频段）。
@@ -39,7 +39,7 @@
 - **Epson**: EcoTank & WorkForce network models.
 - **Fuji Xerox / Kyocera / Ricoh / Pantum / Lenovo / Xiaomi / Huawei**: All network printers supporting standard IPP (631) or RAW JetDirect (9100).
 
-> **Have a legacy USB-only printer?** Plug it into a home Windows PC, open our Pure-Rust [**Windows PC Client (v2.2.9)**](windows-client.md#english), and enable the 100% free **Home Gateway** mode to print from anywhere over 4G/5G!
+> **Have a legacy USB-only printer?** Plug it into a home Windows PC, open our Pure-Rust [**Windows PC Client (v2.3.0)**](windows-client.md#english), and enable the 100% free **Home Gateway** mode to print from anywhere over 4G/5G!
 
 ### 2. Quick LAN Discovery Troubleshooting
 1. **Same Subnet**: Ensure phone and printer share the same router/VLAN (avoid Guest Wi-Fi or AP Isolation).
