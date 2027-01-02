@@ -11,7 +11,7 @@
 > 无需安装臃肿的 CUPS 套件，不占路由器宝贵闪存，只要家里路由器不断电，4G/5G 异地远程打印永不掉线！
 
 ### 1. 插件下载与环境要求
-- **安装包下载**：[`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.1/luci-app-hawkeye-gateway_1.5.6-1_all.ipk)（[仓库内文件](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`）
+- **安装包下载**：[`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.2/luci-app-hawkeye-gateway_1.5.6-1_all.ipk)（[仓库内文件](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`）
 - **兼容架构**：全架构通用 (`all.ipk`)，支持 `x86_64`、`ARM64 / aarch64`、`ARMv7`、`MIPS`、`MT7621`、`GL.iNet`、`iStoreOS`、`ImmortalWrt` 等各类 OpenWrt 固件。
 - **最小依赖**：仅需极简 `python3-light`（零第三方 Python 依赖）。
 
@@ -40,7 +40,7 @@
 > No heavy CUPS stack, no port forwarding, no public IP—keep remote 600/1200 DPI printing always online on your home router!
 
 ### 1. Download & Requirements
-- **Package**: [`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.1/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) ([In-Repo Copy](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`)
+- **Package**: [`luci-app-hawkeye-gateway_1.5.6-1_all.ipk`](https://github.com/yjitx888/HawkEye-Print/releases/download/v1.18.2/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) ([In-Repo Copy](../downloads/openwrt/luci-app-hawkeye-gateway_1.5.6-1_all.ipk) · `120 KB`)
 - **Supported Architectures**: Architecture-independent (`all.ipk`) — works on `x86_64`, `ARM64/aarch64`, `ARMv7`, `MIPS`, `MT7621`, `GL.iNet`, `iStoreOS`, and `ImmortalWrt`.
 - **Minimal Dependency**: Only `python3-light` (zero third-party pip packages).
 
